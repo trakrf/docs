@@ -218,6 +218,10 @@ const config: Config = {
               label: "Terms and Conditions",
               to: "/terms",
             },
+            {
+              label: "SMS Opt-In",
+              to: "/sms-opt-in",
+            },
           ],
         },
       ],
