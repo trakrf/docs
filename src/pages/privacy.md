@@ -1,11 +1,11 @@
 ---
 title: Privacy Policy
-description: Privacy Policy for TrakRF, including how mobile numbers used for SMS alerts are handled.
+description: Privacy Policy for TrakRF, including how mobile numbers and email addresses used for alerts are handled.
 ---
 
 # Privacy Policy for TrakRF
 
-_Last Updated: November 24, 2026_
+_Last Updated: December 6, 2026_
 
 Thank you for visiting TrakRF ("we," "us," or "our"). This Privacy Policy outlines how we collect,
 use, and protect your personal and non-personal information when you use our website located at
@@ -23,7 +23,8 @@ We collect the following personal information from you:
 - **Name:** We collect your name to personalize your experience and communicate with you
   effectively.
 - **Email:** We collect your email address to send you important information regarding your orders,
-  updates, and communication.
+  updates, and communication. If an email address is subscribed to asset alerts, we also use it to
+  send those alerts. See section 5.
 - **Payment Information:** We collect payment details to process your orders securely. However, we
   do not store your payment information on our servers. Payments are processed by trusted
   third-party payment processors.
@@ -47,7 +48,7 @@ subscribed to.
 
 We do not share your personal data with any third parties except as required for order processing
 and providing our services (e.g., sharing your information with payment processors, or with our
-messaging provider to deliver SMS alerts). We do not sell, trade, or rent your personal information
+messaging providers to deliver SMS and email alerts). We do not sell, trade, or rent your personal information
 to others.
 
 ## 4. SMS Alerts and Mobile Numbers
@@ -64,19 +65,32 @@ subscribed in the TrakRF application with the number owner's consent. See
 - Reply **STOP** to any TrakRF message to opt out, or **HELP** for help. Message frequency varies.
   Message and data rates may apply.
 
-## 5. Children's Privacy
+## 5. Email Alerts
+
+TrakRF sends transactional email alerts about asset activity to addresses that have been subscribed
+in the TrakRF application with the address owner's consent. The address may belong to someone who
+does not have a TrakRF account.
+
+- An alert is sent when a subscribed asset changes location or triggers an alarm. Message frequency
+  varies.
+- We do not use an address that was added only to receive alerts for marketing or promotional
+  purposes.
+- To opt out, ask the organization that subscribed you to switch the alerts off, or email
+  [support@trakrf.id](mailto:support@trakrf.id).
+
+## 6. Children's Privacy
 
 TrakRF is not intended for children under the age of 13. We do not knowingly collect personal
 information from children. If you are a parent or guardian and believe that your child has provided
 us with personal information, please contact us at the email address provided below.
 
-## 6. Updates to the Privacy Policy
+## 7. Updates to the Privacy Policy
 
 We may update this Privacy Policy from time to time to reflect changes in our practices or for other
 operational, legal, or regulatory reasons. Any updates will be posted on this page, and we may notify
 you via email about significant changes.
 
-## 7. Contact Information
+## 8. Contact Information
 
 If you have any questions, concerns, or requests related to this Privacy Policy, you can contact us
 at:
