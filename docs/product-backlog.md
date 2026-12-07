@@ -5,7 +5,7 @@ description: Enhancements planned for TrakRF, grouped by theme. Direction, not a
 
 # Product backlog
 
-What we plan to build, grouped by theme. For what has already shipped, see the [release notes](./release-notes).
+What we plan to build, grouped by theme. Items marked "in progress" are being built now. For what has already shipped, see the [release notes](./release-notes).
 
 :::note Direction, not a promise
 This page shows where TrakRF is heading. It carries no dates, the order means nothing, and any item can change or be dropped. If one of these would decide a purchase or a rollout for you, [email support](mailto:support@trakrf.id). Hearing who needs what is how the order gets set.
@@ -26,7 +26,7 @@ This page shows where TrakRF is heading. It carries no dates, the order means no
 - **Reconcile against last-known locations.** Check an expected list against where each asset was last seen, without scanning everything again. It flags what has moved and what has not been seen lately.
 - **Baseline inventory and missing-asset reports.** Record what belongs at each location, then get a report of what is missing.
 - **Offline handheld inventory.** Keep scanning with no connection. The results sync when you are back online.
-- **Phone camera scanning.** Read a barcode with your phone's camera, with no reader attached.
+- **Phone camera scanning** (in progress). Read a barcode with your phone's camera, with no reader attached.
 - **Quantity-based inventory.** Track stock by quantity, not only as individually identified assets.
 
 ## Assets, people and locations
@@ -42,7 +42,7 @@ This page shows where TrakRF is heading. It carries no dates, the order means no
 
 - **Impinj readers.** Use Impinj fixed readers with TrakRF.
 - **Chainway readers.** Use Chainway RFID readers with TrakRF.
-- **CSL CS203X.** Use the CSL CS203X fixed reader with TrakRF.
+- **CSL CS203X** (in progress). Use the CSL CS203X fixed reader with TrakRF.
 - **Live read display.** A small standalone screen for a read point. It shows tags as they are read, without anyone opening the app.
 - **Four-output alarm device.** Drive up to four lights, sirens or door signals from one read point.
 - **Gateway and tag provisioner in one.** A Bluetooth gateway that also updates tag settings as tags pass by, so a tag never has to be collected to be changed. It also lets you set up tags and gateways from TrakRF, not from each vendor's own app.
