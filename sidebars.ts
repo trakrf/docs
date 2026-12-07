@@ -68,6 +68,7 @@ const sidebars: SidebarsConfig = {
     },
   ],
   releaseNotesSidebar: ["release-notes"],
+  productBacklogSidebar: ["product-backlog"],
   integrationsSidebar: [
     "integrations/index",
     {
