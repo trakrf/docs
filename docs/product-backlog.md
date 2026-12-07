@@ -45,14 +45,14 @@ This page shows where TrakRF is heading. It carries no dates, the order means no
 - **CSL CS203X.** Use the CSL CS203X fixed reader with TrakRF.
 - **Live read display.** A small standalone screen for a read point. It shows tags as they are read, without anyone opening the app.
 - **Four-output alarm device.** Drive up to four lights, sirens or door signals from one read point.
-- **Gateway and tag provisioner in one.** A Bluetooth gateway that also updates tag settings as tags pass by, so a tag never has to be collected to be changed.
+- **Gateway and tag provisioner in one.** A Bluetooth gateway that also updates tag settings as tags pass by, so a tag never has to be collected to be changed. It also lets you set up tags and gateways from TrakRF, not from each vendor's own app.
 - **Reader health in the app.** See that every fixed reader is reading, check one on demand, and get a prompt when its software is out of date.
 - **Readers on restricted networks.** Connect fixed readers over port 443, for sites that block other outbound ports.
 
 ## Kits
 
 - **Productized demo and starter kits.** Kits that arrive preconfigured: plug them in and read tags, with no on-site engineering.
-- **Demo kit configurator.** Choose the readers, tags and outputs for a kit, and order it online.
+- **Demo kit configurator.** Choose the readers, tags and outputs for a kit, enter your site's network details such as the Wi-Fi name and passphrase, and order it online. The kit arrives already set up for your network.
 
 ## Accounts and integrations
 
