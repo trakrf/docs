@@ -168,6 +168,12 @@ const config: Config = {
           label: "Release Notes",
         },
         {
+          type: "docSidebar",
+          sidebarId: "productBacklogSidebar",
+          position: "left",
+          label: "Backlog",
+        },
+        {
           href: "https://github.com/trakrf/docs",
           label: "GitHub",
           position: "right",
@@ -191,6 +197,10 @@ const config: Config = {
             {
               label: "Release Notes",
               to: "/docs/release-notes",
+            },
+            {
+              label: "Product Backlog",
+              to: "/docs/product-backlog",
             },
           ],
         },
