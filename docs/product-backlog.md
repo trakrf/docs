@@ -34,7 +34,7 @@ This page shows where TrakRF is heading. It carries no dates, the order means no
 - **People, assets and inventory.** Mark each record as a person, an asset or an inventory item, so maps, mustering and reports treat each kind correctly.
 - **Custom fields for assets.** Add your own fields to assets, so a record holds what your organization tracks.
 - **Custom fields for locations.** The same for locations.
-- **Tag filtering and display.** Ignore tags that are not yours, and show tag numbers in a shorter, readable form.
+- **Tag prefix management.** Add one or more prefixes for your EPC numbering scheme. The app then hides the prefix wherever a tag number appears, in reads and in reports, so the number matches what is printed on the label. Fixed readers can use the same list to ignore tags that are not yours. See [How TrakRF shows tag IDs](./integrations/tag-numbering#how-trakrf-shows-tag-ids).
 - **Tag numbers in lists and reports.** Show the tag number on reports, and sort assets by it.
 - **Tag battery health.** See which Bluetooth tags are running low on battery before they stop reporting.
 
