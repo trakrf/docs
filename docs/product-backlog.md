@@ -54,8 +54,9 @@ This page shows where TrakRF is heading. It carries no dates, the order means no
 - **Productized demo and starter kits.** Kits that arrive preconfigured: plug them in and read tags, with no on-site engineering.
 - **Demo kit configurator.** Choose the readers, tags and outputs for a kit, enter your site's network details such as the Wi-Fi name and passphrase, and order it online. The kit arrives already set up for your network.
 
-## Accounts and integrations
+## App, accounts and integrations
 
+- **Native mobile app.** A native TrakRF app for phones, alongside the web app, with device setup that is friendlier than the vendors' own apps.
 - **Single sign-on.** Sign in through your company's identity provider, with SAML or OIDC.
 - **More ways to sign in.** Email sign-in links and Google sign-in.
 - **Organization ownership.** Transfer ownership of an organization to another member.
