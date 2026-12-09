@@ -78,8 +78,8 @@ reads:
 > about _[asset]_ at _[email]_ and _[phone]_. They will get an alert when the asset changes location
 > or triggers an alarm. Consent is not a condition of purchase. Message frequency varies. Message and
 > data rates may apply. Reply HELP for help or STOP to opt out of texts. To opt out of emails, they
-> can ask your organization to turn these alerts off. See the [Terms and Conditions](/terms) and
-> [Privacy Policy](/privacy).
+> can use the unsubscribe link at the end of every alert email. See the
+> [Terms and Conditions](/terms) and [Privacy Policy](/privacy).
 
 If you are subscribing your own number, ticking it records your own agreement. If you are adding
 someone else, only tick it once the person who owns that number has agreed to receive the alerts. If
