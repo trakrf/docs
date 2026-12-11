@@ -34,6 +34,13 @@ reads:
 > can ask your organization to turn these alerts off. See the [Terms and Conditions](/terms) and
 > [Privacy Policy](/privacy).
 
+When the contact is subscribed by email only, the checkbox reads:
+
+> I confirm _[contact]_ has agreed to receive automated email alerts from TrakRF about _[asset]_ at
+> _[email]_. They will get an alert when the asset changes location or triggers an alarm. Message
+> frequency varies. To opt out, they can ask your organization to turn these alerts off. See the
+> [Terms and Conditions](/terms) and [Privacy Policy](/privacy).
+
 ## The opt-in form
 
 With SMS chosen and the consent box unticked, **Subscribe** is disabled:

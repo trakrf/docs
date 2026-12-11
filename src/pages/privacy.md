@@ -5,7 +5,7 @@ description: Privacy Policy for TrakRF, including how mobile numbers and email a
 
 # Privacy Policy for TrakRF
 
-_Last Updated: December 6, 2026_
+_Last Updated: December 11, 2026_
 
 Thank you for visiting TrakRF ("we," "us," or "our"). This Privacy Policy outlines how we collect,
 use, and protect your personal and non-personal information when you use our website located at
@@ -75,7 +75,9 @@ does not have a TrakRF account.
   varies.
 - We do not use an address that was added only to receive alerts for marketing or promotional
   purposes.
-- To opt out, ask the organization that subscribed you to switch the alerts off, or email
+- We do not sell these addresses, or share them with third parties or affiliates for marketing or
+  promotional purposes. We share them only with the messaging provider that delivers the emails.
+- To opt out, ask the organization that subscribed you to switch the alerts off. For help, email
   [support@trakrf.id](mailto:support@trakrf.id).
 
 ## 6. Children's Privacy
