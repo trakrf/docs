@@ -77,7 +77,12 @@ does not have a TrakRF account.
   purposes.
 - We do not sell these addresses, or share them with third parties or affiliates for marketing or
   promotional purposes. We share them only with the messaging provider that delivers the emails.
-- To opt out, ask the organization that subscribed you to switch the alerts off. For help, email
+- To opt out, use the link at the end of every alert email, "Unsubscribe or change which alerts you
+  get". It opens a TrakRF page, with no sign-in needed, where you can stop alerts for that one asset
+  or stop all alert emails from that organization, and turn them back on later. The Unsubscribe
+  button your mail app shows (for example in Gmail) stops all alert emails from that organization.
+- Once you unsubscribe, the organization cannot turn your alerts back on; only you can.
+- You can also ask the organization that subscribed you to switch the alerts off. For help, email
   [support@trakrf.id](mailto:support@trakrf.id).
 
 ## 6. Children's Privacy
