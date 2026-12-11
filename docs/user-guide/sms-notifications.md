@@ -78,15 +78,15 @@ reads:
 > about _[asset]_ at _[email]_ and _[phone]_. They will get an alert when the asset changes location
 > or triggers an alarm. Consent is not a condition of purchase. Message frequency varies. Message and
 > data rates may apply. Reply HELP for help or STOP to opt out of texts. To opt out of emails, they
-> can ask your organization to turn these alerts off. See the [Terms and Conditions](/terms) and
-> [Privacy Policy](/privacy).
+> can use the unsubscribe link at the end of every alert email. See the
+> [Terms and Conditions](/terms) and [Privacy Policy](/privacy).
 
 When the contact is subscribed by email only, the checkbox reads:
 
 > I confirm _[contact]_ has agreed to receive automated email alerts from TrakRF about _[asset]_ at
 > _[email]_. They will get an alert when the asset changes location or triggers an alarm. Message
-> frequency varies. To opt out, they can ask your organization to turn these alerts off. See the
-> [Terms and Conditions](/terms) and [Privacy Policy](/privacy).
+> frequency varies. To opt out, they can use the unsubscribe link at the end of every alert email. See
+> the [Terms and Conditions](/terms) and [Privacy Policy](/privacy).
 
 If you are subscribing your own number, ticking it records your own agreement. If you are adding
 someone else, only tick it once they have agreed to receive alerts on every channel you chose. If they
@@ -105,8 +105,9 @@ Opting out is just as simple as opting in, and you can do it at any time.
 - **By text:** reply **STOP** to any TrakRF message. You will receive one confirmation and no further
   texts.
 - **Resume messages:** reply **START** to the same number.
-- **Email alerts:** replying **STOP** stops texts only. To stop emails, ask the organization that
-  subscribed you to click **Switch off** next to your email subscription.
+- **Email alerts:** replying **STOP** stops texts only. To stop emails, use the unsubscribe link at the
+  end of every alert email. You can also ask the organization that subscribed you to click **Switch
+  off** next to your email subscription.
 - **Get help:** reply **HELP**, or email [support@trakrf.id](mailto:support@trakrf.id).
 
 Carriers are not liable for delayed or undelivered messages.

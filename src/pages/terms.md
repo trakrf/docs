@@ -49,7 +49,12 @@ send messages to people who have not agreed to receive them.
   application, either by the address's owner or by a member of the organization monitoring the asset
   with the owner's agreement, and the person subscribing it confirms that consent. The owner may be a
   contact of the organization without a TrakRF account.
-- **Opt-out:** ask the organization that subscribed you to switch the alerts off in the application.
+- **Opt-out:** every alert email ends with a link, "Unsubscribe or change which alerts you get". It
+  opens a TrakRF page, with no sign-in needed, where you can stop alerts for that one asset or stop
+  all alert emails from that organization, and turn them back on later. The Unsubscribe button your
+  mail app shows (for example in Gmail) stops all alert emails from that organization. Once you
+  unsubscribe, the organization cannot turn your alerts back on; only you can. You can also ask the
+  organization that subscribed you to switch the alerts off in the application.
 - **Help:** email [support@trakrf.id](mailto:support@trakrf.id).
 - **Message frequency varies** with asset activity.
 - How email addresses are handled is described in our [Privacy Policy](/privacy).
