@@ -81,9 +81,17 @@ reads:
 > can use the unsubscribe link at the end of every alert email. See the
 > [Terms and Conditions](/terms) and [Privacy Policy](/privacy).
 
+When the contact is subscribed by email only, the checkbox reads:
+
+> I confirm _[contact]_ has agreed to receive automated email alerts from TrakRF about _[asset]_ at
+> _[email]_. They will get an alert when the asset changes location or triggers an alarm. Message
+> frequency varies. To opt out, they can use the unsubscribe link at the end of every alert email. See
+> the [Terms and Conditions](/terms) and [Privacy Policy](/privacy).
+
 If you are subscribing your own number, ticking it records your own agreement. If you are adding
-someone else, only tick it once the person who owns that number has agreed to receive the alerts. If
-they have not, untick **SMS** and subscribe them by email instead.
+someone else, only tick it once they have agreed to receive alerts on every channel you chose. If they
+have not agreed to texts, untick **SMS**. Subscribe them by email only if they have agreed to email
+alerts.
 
 ## How to opt out or get help
 
@@ -97,6 +105,9 @@ Opting out is just as simple as opting in, and you can do it at any time.
 - **By text:** reply **STOP** to any TrakRF message. You will receive one confirmation and no further
   texts.
 - **Resume messages:** reply **START** to the same number.
+- **Email alerts:** replying **STOP** stops texts only. To stop emails, use the unsubscribe link at the
+  end of every alert email. You can also ask the organization that subscribed you to click **Switch
+  off** next to your email subscription.
 - **Get help:** reply **HELP**, or email [support@trakrf.id](mailto:support@trakrf.id).
 
 Carriers are not liable for delayed or undelivered messages.

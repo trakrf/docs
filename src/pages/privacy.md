@@ -5,7 +5,7 @@ description: Privacy Policy for TrakRF, including how mobile numbers and email a
 
 # Privacy Policy for TrakRF
 
-_Last Updated: December 6, 2026_
+_Last Updated: December 11, 2026_
 
 Thank you for visiting TrakRF ("we," "us," or "our"). This Privacy Policy outlines how we collect,
 use, and protect your personal and non-personal information when you use our website located at
@@ -75,12 +75,14 @@ does not have a TrakRF account.
   varies.
 - We do not use an address that was added only to receive alerts for marketing or promotional
   purposes.
+- We do not sell these addresses, or share them with third parties or affiliates for marketing or
+  promotional purposes. We share them only with the messaging provider that delivers the emails.
 - To opt out, use the link at the end of every alert email, "Unsubscribe or change which alerts you
   get". It opens a TrakRF page, with no sign-in needed, where you can stop alerts for that one asset
   or stop all alert emails from that organization, and turn them back on later. The Unsubscribe
   button your mail app shows (for example in Gmail) stops all alert emails from that organization.
 - Once you unsubscribe, the organization cannot turn your alerts back on; only you can.
-- You can also ask the organization that subscribed you to switch the alerts off, or email
+- You can also ask the organization that subscribed you to switch the alerts off. For help, email
   [support@trakrf.id](mailto:support@trakrf.id).
 
 ## 6. Children's Privacy
