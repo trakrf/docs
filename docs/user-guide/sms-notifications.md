@@ -22,11 +22,11 @@ promotional messages by SMS.
 
 Example messages:
 
-> TrakRF: Forklift 12 was seen at Loading Dock B at 14:05 UTC.
+> TrakRF: Forklift 12 is now at Loading Dock B on 20 Oct 2026, 14:05 UTC.
 
-> TrakRF: Pallet 4471 moved from Warehouse A to Yard Gate at 09:32 UTC.
+> TrakRF: Pallet 4471 moved from Warehouse A to Yard Gate on 20 Oct 2026, 09:32 UTC.
 
-> TrakRF: Cart 7 triggered an alarm at Exit Door 2 at 18:47 UTC.
+> TrakRF: Cart 7 triggered an alarm at Exit Door 2 on 20 Oct 2026, 18:47 UTC.
 
 **Message frequency varies** with how much activity occurs on the assets and locations you subscribe
 to. **Message and data rates may apply.**
@@ -50,9 +50,9 @@ Either way, the steps in the app are the same:
 2. Click **Add subscriber**, then pick an existing contact (yourself, or the person you are adding)
    or add a new one with the mobile number.
 3. Under **Send alerts by**, tick **SMS**.
-4. Read the SMS consent statement below the channels and tick its checkbox. The checkbox is **never
+4. Read the consent statement below the channels and tick its checkbox. The checkbox is **never
    pre-checked**, and **Subscribe** stays disabled until it is ticked. It is cleared again whenever
-   the contact or the number changes.
+   the contact, the number or the choice of channels changes.
 5. Click **Subscribe**.
 
 ![Add subscriber form with SMS chosen: the SMS consent checkbox is unticked and Subscribe is disabled](/img/user-guide/sms-opt-in-consent.png)
@@ -71,9 +71,27 @@ The consent statement reads, with the contact, asset and number filled in:
 > Message and data rates may apply. Reply HELP for help or STOP to opt out. See the
 > [Terms and Conditions](/terms) and [Privacy Policy](/privacy).
 
+When the contact is subscribed by email and SMS together, the same single checkbox covers both and
+reads:
+
+> I confirm _[contact]_ has agreed to receive recurring automated email and SMS alerts from TrakRF
+> about _[asset]_ at _[email]_ and _[phone]_. They will get an alert when the asset changes location
+> or triggers an alarm. Consent is not a condition of purchase. Message frequency varies. Message and
+> data rates may apply. Reply HELP for help or STOP to opt out of texts. To opt out of emails, they
+> can ask your organization to turn these alerts off. See the [Terms and Conditions](/terms) and
+> [Privacy Policy](/privacy).
+
+When the contact is subscribed by email only, the checkbox reads:
+
+> I confirm _[contact]_ has agreed to receive automated email alerts from TrakRF about _[asset]_ at
+> _[email]_. They will get an alert when the asset changes location or triggers an alarm. Message
+> frequency varies. To opt out, they can ask your organization to turn these alerts off. See the
+> [Terms and Conditions](/terms) and [Privacy Policy](/privacy).
+
 If you are subscribing your own number, ticking it records your own agreement. If you are adding
-someone else, only tick it once the person who owns that number has agreed to receive the alerts. If
-they have not, untick **SMS** and subscribe them by email instead.
+someone else, only tick it once they have agreed to receive alerts on every channel you chose. If they
+have not agreed to texts, untick **SMS**. Subscribe them by email only if they have agreed to email
+alerts.
 
 ## How to opt out or get help
 
@@ -87,6 +105,8 @@ Opting out is just as simple as opting in, and you can do it at any time.
 - **By text:** reply **STOP** to any TrakRF message. You will receive one confirmation and no further
   texts.
 - **Resume messages:** reply **START** to the same number.
+- **Email alerts:** replying **STOP** stops texts only. To stop emails, ask the organization that
+  subscribed you to click **Switch off** next to your email subscription.
 - **Get help:** reply **HELP**, or email [support@trakrf.id](mailto:support@trakrf.id).
 
 Carriers are not liable for delayed or undelivered messages.

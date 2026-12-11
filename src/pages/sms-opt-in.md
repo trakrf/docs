@@ -10,18 +10,35 @@ A signed-in member of an organization subscribes one of their own staff or conta
 alerts in the TrakRF application. To send those alerts by SMS, they must tick a consent checkbox
 confirming that the contact agreed to receive them, and they must do this every time they subscribe
 a number. The checkbox is never pre-ticked. **Subscribe** stays disabled until it is ticked, and the
-tick is cleared whenever the contact, the number or the SMS choice changes. Recipients can reply
+tick is cleared whenever the contact, the number or the choice of channels changes. Recipients can reply
 **STOP** to any message to opt out, or **HELP** for help. Help is also available at
 [support@trakrf.id](mailto:support@trakrf.id). Message frequency varies. Message and data rates may
 apply.
 
 ## Consent wording
 
-The checkbox reads as follows, with the contact's name, the asset and the mobile number filled in:
+For SMS alerts, the checkbox reads as follows, with the contact's name, the asset and the mobile number filled in:
 
 > I confirm _[contact]_ has agreed to receive recurring automated SMS alerts from TrakRF about
 > _[asset]_ at _[phone]_. Consent is not a condition of purchase. Message frequency varies. Message
 > and data rates may apply. Reply HELP for help or STOP to opt out. See the
+> [Terms and Conditions](/terms) and [Privacy Policy](/privacy).
+
+When the contact is subscribed by email and SMS together, the same single checkbox covers both and
+reads:
+
+> I confirm _[contact]_ has agreed to receive recurring automated email and SMS alerts from TrakRF
+> about _[asset]_ at _[email]_ and _[phone]_. They will get an alert when the asset changes location
+> or triggers an alarm. Consent is not a condition of purchase. Message frequency varies. Message and
+> data rates may apply. Reply HELP for help or STOP to opt out of texts. To opt out of emails, they
+> can ask your organization to turn these alerts off. See the [Terms and Conditions](/terms) and
+> [Privacy Policy](/privacy).
+
+When the contact is subscribed by email only, the checkbox reads:
+
+> I confirm _[contact]_ has agreed to receive automated email alerts from TrakRF about _[asset]_ at
+> _[email]_. They will get an alert when the asset changes location or triggers an alarm. Message
+> frequency varies. To opt out, they can ask your organization to turn these alerts off. See the
 > [Terms and Conditions](/terms) and [Privacy Policy](/privacy).
 
 ## The opt-in form
